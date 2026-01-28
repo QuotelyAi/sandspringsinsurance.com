@@ -1,0 +1,9 @@
+.vercel
+.next
+node_modules
+.env
+.env.local
+.env.production
+content/leads.json
+*.tsbuildinfo
+next-env.d.ts
